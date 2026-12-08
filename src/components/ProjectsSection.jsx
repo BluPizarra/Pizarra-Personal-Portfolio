@@ -61,14 +61,19 @@ const mergeGithubWithCurated = (apiRepos) => {
   const curatedKeys = new Set(
     CURATED_PROJECTS.map((p) => p.repoName.toLowerCase())
   );
+  const excludedKeys = new Set([
+    'blupizarra',
+    'my-poem',
+    'webprog-it252',
+    'pizarra-personal-portfolio',
+    'mobprog-personal-profile',
+  ]);
   const extras = apiRepos
     .filter(
       (repo) =>
         !repo.fork &&
         !curatedKeys.has(repo.name.toLowerCase()) &&
-        repo.name.toLowerCase() !== 'blupizarra' &&
-        repo.name.toLowerCase() !== 'my-poem' &&
-        repo.name.toLowerCase() !== 'webprog-it252'
+        !excludedKeys.has(repo.name.toLowerCase())
     )
     .map((repo) => ({
       id: repo.name,

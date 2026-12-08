@@ -1,29 +1,5 @@
 export const CURATED_PROJECTS = [
   {
-    repoName: 'Pizarra-Personal-Portfolio',
-    title: 'Pizarra Personal Portfolio (SPA)',
-    course: 'WEBPROG',
-    category: 'Web & UI',
-    summary:
-      'Responsive multi-page developer portfolio SPA built with React 19, Vite, Tailwind CSS, Sass, React Router, and live GitHub API integration.',
-    techStack: ['React 19', 'Vite', 'Tailwind CSS', 'Sass', 'React Router'],
-    isCompleted: true,
-    repoUrl: 'https://github.com/BluPizarra/Pizarra-Personal-Portfolio',
-    liveUrl: 'https://blupizarra.github.io/Pizarra-Personal-Portfolio/',
-  },
-  {
-    repoName: 'MOBPROG-PERSONAL-PROFILE',
-    title: 'Personal Developer Portfolio (SPA)',
-    course: 'MOBPROG',
-    category: 'Web & UI',
-    summary:
-      'Multi-route developer portfolio built with React 19, Vite, Tailwind CSS, Sass, CSS Modules, and live GitHub API synchronization.',
-    techStack: ['React 19', 'Vite', 'Tailwind CSS', 'Sass', 'React Router'],
-    isCompleted: true,
-    repoUrl: 'https://github.com/BluPizarra/MOBPROG-PERSONAL-PROFILE',
-    liveUrl: 'https://blupizarra.github.io/MOBPROG-PERSONAL-PROFILE/',
-  },
-  {
     repoName: 'PersonalProfile-MOBPROG',
     title: 'APC Academic Portfolio (v1)',
     course: 'MOBPROG',
