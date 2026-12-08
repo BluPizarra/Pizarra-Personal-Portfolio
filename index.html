@@ -3,19 +3,222 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bludylan Cyrus Pizarra | Software &amp; Web Developer Portfolio</title>
     <meta
       name="description"
-      content="Personal developer and academic engineering portfolio of Bludylan Cyrus Pizarra, BS Information Technology undergraduate at Asia Pacific College."
+      content="Official developer portfolio of Bludylan Cyrus Pizarra (@BluPizarra), BS Information Technology undergraduate at Asia Pacific College building React web apps, MySQL databases, Python graph tools, and 74xx digital logic systems."
     />
-    <title>Bludylan Cyrus Pizarra | Developer Portfolio</title>
+    <meta name="author" content="Bludylan Cyrus A. Pizarra" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link
+      rel="canonical"
+      href="https://blupizarra.github.io/Pizarra-Personal-Portfolio/"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Bludylan Cyrus Pizarra" />
+    <meta
+      property="og:title"
+      content="Bludylan Cyrus Pizarra | Software &amp; Web Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Official portfolio of Bludylan Cyrus A. Pizarra (@BluPizarra), BS IT student at Asia Pacific College specializing in React, Vite, Tailwind CSS, MySQL, Python, and embedded systems."
+    />
+    <meta
+      property="og:url"
+      content="https://blupizarra.github.io/Pizarra-Personal-Portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://blupizarra.github.io/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Portrait of Bludylan Cyrus Pizarra"
+    />
+    <meta property="profile:first_name" content="Bludylan Cyrus" />
+    <meta property="profile:last_name" content="Pizarra" />
+    <meta property="profile:username" content="BluPizarra" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Bludylan Cyrus Pizarra | Software &amp; Web Developer Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Official portfolio of Bludylan Cyrus Pizarra (@BluPizarra): React SPAs, MySQL database schemas, Python graph algorithms, research papers, and 18 verified certifications."
+    />
+    <meta
+      name="twitter:image"
+      content="https://blupizarra.github.io/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+    />
+
+    <!-- Discovery & Agent Catalog Links -->
     <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
     <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <link
+      rel="sitemap"
+      type="application/xml"
+      title="Sitemap"
+      href="%BASE_URL%sitemap.xml"
+    />
+    <link
+      rel="alternate"
+      type="text/plain"
+      title="LLMs Context"
+      href="%BASE_URL%llms.txt"
+    />
+    <link
+      rel="ai-catalog"
+      type="application/json"
+      href="%BASE_URL%.well-known/ai-catalog.json"
+    />
+
+    <!-- Hero Portrait Preload -->
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%profile-portrait.jpg"
+      fetchpriority="high"
+    />
+
+    <!-- Non-Render-Blocking Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
+
+    <!-- Structured Data (Person, ProfilePage, WebSite, FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#person",
+            "name": "Bludylan Cyrus Pizarra",
+            "givenName": "Bludylan Cyrus",
+            "familyName": "Pizarra",
+            "alternateName": [
+              "Bludylan Cyrus A. Pizarra",
+              "BluPizarra",
+              "Blu Pizarra"
+            ],
+            "jobTitle": "BS Information Technology Undergraduate & Web Developer",
+            "description": "Second-year BS Information Technology undergraduate at Asia Pacific College (3.79 GPA, expected 2029) specializing in React single-page applications, WCAG-accessible UI systems, normalized MySQL databases, Python graph algorithms, and Arduino + 74xx digital logic hardware.",
+            "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/",
+            "image": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/profile-portrait.jpg",
+            "email": "mailto:bludylanp@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Taguig City",
+              "addressRegion": "Metro Manila",
+              "addressCountry": "PH"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Asia Pacific College",
+              "sameAs": "https://www.apc.edu.ph/"
+            },
+            "alumniOf": {
+              "@type": "HighSchool",
+              "name": "Taguig Science High School"
+            },
+            "knowsLanguage": ["English", "Filipino"],
+            "knowsAbout": [
+              "React",
+              "Vite",
+              "Tailwind CSS",
+              "JavaScript",
+              "MySQL",
+              "Python",
+              "Java",
+              "WCAG Accessibility",
+              "Arduino",
+              "74xx TTL Digital Logic"
+            ],
+            "sameAs": [
+              "https://github.com/BluPizarra",
+              "https://www.linkedin.com/in/bludylan-cyrus-pizarra-a48434378",
+              "https://blupizarra.github.io/MOBPROG-PERSONAL-PROFILE/",
+              "https://blupizarra.github.io/Shadecoded/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#website",
+            "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/",
+            "name": "Bludylan Cyrus Pizarra | Developer Portfolio",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#profilepage",
+            "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/",
+            "name": "Bludylan Cyrus Pizarra | Software & Web Developer Portfolio",
+            "isPartOf": {
+              "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#website"
+            },
+            "mainEntity": {
+              "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#person"
+            },
+            "dateCreated": "2026-12-08T00:00:00+08:00",
+            "dateModified": "2026-12-08T12:15:00+08:00"
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Bludylan Cyrus Pizarra?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bludylan Cyrus A. Pizarra (@BluPizarra) is a 2nd Year BS Information Technology student at Asia Pacific College in Makati City, Philippines (3.79 GPA, expected graduation 2029) and a With Honors graduate of Taguig Science High School. He builds React + Vite web applications, WCAG-accessible UI prototypes, normalized MySQL (3NF) databases, Python graph tools, and Arduino + 74xx digital logic circuits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What development services can Bludylan Cyrus Pizarra offer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "He builds React and Tailwind single-page web applications, WCAG-accessible UI prototypes, normalized MySQL (3NF) database schemas, Python graph algorithms, and Arduino + 74xx digital logic circuits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where are his research papers and technical certifications listed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "His six completed academic research manuscripts (PDF) are published on the Research page, and his 18 verified certifications from Microsoft Learn, LinkedIn Learning, The Linux Foundation (LFS101), and DataCamp are listed on the Certifications page."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
     <script>
       (function () {
         try {
@@ -50,7 +253,66 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Initial semantic HTML snapshot for crawlers and non-JS agents (replaced on React mount) -->
+      <header>
+        <nav aria-label="Primary pages">
+          <a href="/Pizarra-Personal-Portfolio/">Overview</a>
+          <a href="/Pizarra-Personal-Portfolio/projects">Projects</a>
+          <a href="/Pizarra-Personal-Portfolio/research">Research</a>
+          <a href="/Pizarra-Personal-Portfolio/certifications">Certifications</a>
+          <a href="/Pizarra-Personal-Portfolio/experience">Experience &amp; Skills</a>
+          <a href="/Pizarra-Personal-Portfolio/stack">Technical Stack</a>
+          <a href="/Pizarra-Personal-Portfolio/gear">Gear</a>
+          <a href="/Pizarra-Personal-Portfolio/gallery">Gallery</a>
+          <a href="/Pizarra-Personal-Portfolio/contact">Contact</a>
+        </nav>
+      </header>
+      <main>
+        <h1>Bludylan Cyrus Pizarra</h1>
+        <p>
+          Bludylan Cyrus A. Pizarra (@BluPizarra) is a second-year BS Information
+          Technology undergraduate at Asia Pacific College in Makati City, Philippines
+          (3.79 GPA, expected graduation 2029) and a With Honors graduate of Taguig
+          Science High School. He focuses on React single-page applications, WCAG AA
+          accessibility, normalized MySQL (3NF) databases, Python graph algorithms, and
+          Arduino + 74xx TTL embedded hardware.
+        </p>
+        <img
+          src="%BASE_URL%profile-portrait.jpg"
+          alt="Portrait of Bludylan Cyrus Pizarra"
+          width="80"
+          height="80"
+          fetchpriority="high"
+        />
+        <h2>Featured Work &amp; Credentials</h2>
+        <ul>
+          <li>
+            <a href="/Pizarra-Personal-Portfolio/projects">Projects Showcase</a>:
+            Pizarra Personal Portfolio, Shadecoded, Shadecoded Bootstrap, Blu Travel
+            and Nightlife Journal, Travel Route Planner (Dijkstra), WasteNotApp, and
+            5x5 Electronic Parol LED Sequencer.
+          </li>
+          <li>
+            <a href="/Pizarra-Personal-Portfolio/research">Academic Research (6 PDFs)</a>:
+            The Meta Trap (MLBB Regression), Volleyball Trajectory Safety Modeling,
+            CARE-Bot Clinical Assistance Robot, MediGO Business Plan, Singkamas
+            Wastewater Coagulant, and Sipag at Tiyaga.
+          </li>
+          <li>
+            <a href="/Pizarra-Personal-Portfolio/certifications">18 Verified Certifications</a>:
+            Microsoft Learn (SC-900T00), LinkedIn Learning, DataCamp, and The Linux
+            Foundation (LFS101).
+          </li>
+        </ul>
+        <p>
+          Contact: <a href="mailto:bludylanp@gmail.com">bludylanp@gmail.com</a> |
+          <a href="https://github.com/BluPizarra">GitHub (@BluPizarra)</a> |
+          <a href="https://www.linkedin.com/in/bludylan-cyrus-pizarra-a48434378">LinkedIn</a> |
+          <a href="%BASE_URL%Bludylan_Cyrus_Pizarra_Resume.pdf">Resume (PDF)</a>
+        </p>
+      </main>
+    </div>
     <div id="modal-root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

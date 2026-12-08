@@ -26,6 +26,7 @@ const GearSection = () => (
               width={item.width}
               height={item.height}
               loading="lazy"
+              decoding="async"
               className="h-full w-full object-contain"
             />
           </div>

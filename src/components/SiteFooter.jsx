@@ -40,8 +40,30 @@ const SiteFooter = () => (
       </div>
     </div>
 
-    <div className="border-t border-[var(--border)] px-5 pb-20 pt-3 text-center font-mono text-xs text-[var(--text-muted)] lg:pb-4">
-      &copy; {CURRENT_YEAR} {PROFILE.displayName}
+    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] px-5 pb-20 pt-3 font-mono text-xs text-[var(--text-muted)] lg:pb-4">
+      <span>
+        &copy; {CURRENT_YEAR} {PROFILE.displayName}
+      </span>
+      <div className="flex flex-wrap items-center gap-2">
+        <a
+          href={`${import.meta.env.BASE_URL}llms.txt`}
+          className="inline-flex min-h-11 items-center px-1.5 underline decoration-[var(--border)] underline-offset-4 hover:text-[var(--heading)]"
+        >
+          llms.txt
+        </a>
+        <a
+          href={`${import.meta.env.BASE_URL}llms-full.txt`}
+          className="inline-flex min-h-11 items-center px-1.5 underline decoration-[var(--border)] underline-offset-4 hover:text-[var(--heading)]"
+        >
+          llms-full.txt
+        </a>
+        <a
+          href={`${import.meta.env.BASE_URL}sitemap.xml`}
+          className="inline-flex min-h-11 items-center px-1.5 underline decoration-[var(--border)] underline-offset-4 hover:text-[var(--heading)]"
+        >
+          sitemap.xml
+        </a>
+      </div>
     </div>
   </footer>
 );

@@ -99,6 +99,7 @@ const CertificationsPage = () => {
                 width={cert.width}
                 height={cert.height}
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-contain p-2"
               />
             </div>
