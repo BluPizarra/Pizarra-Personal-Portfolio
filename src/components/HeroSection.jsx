@@ -16,25 +16,18 @@ const HeroSection = () => {
         <div className="flex flex-col justify-between gap-6 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8 lg:col-span-7">
           <div className="space-y-4">
             <p className="font-mono text-sm font-medium text-[var(--text-muted)]">
-              {PROFILE.role} · {PROFILE.institution} · {PROFILE.handle}
+              {PROFILE.fullName} · {PROFILE.role}
             </p>
 
             <h1
               id="hero-heading"
               className="fluid-h1 font-extrabold text-[var(--heading)]"
             >
-              {PROFILE.displayName}
+              {PROFILE.serviceHeadline}
             </h1>
 
-            <p className="text-base font-semibold leading-snug text-[var(--heading)] sm:text-lg">
-              {PROFILE.serviceHeadline}
-            </p>
-
-            <p className="max-w-[62ch] text-sm leading-relaxed text-[var(--text)] sm:text-base">
-              {PROFILE.fullName} is a second-year BS Information Technology undergraduate at{' '}
-              {PROFILE.institution} in Makati City ({PROFILE.gpa} GPA, expected{' '}
-              {PROFILE.expectedGraduation}) and a With Honors graduate of Taguig Science High
-              School. {PROFILE.serviceSubheadline}
+            <p className="max-w-[60ch] text-base leading-relaxed text-[var(--text)] sm:text-lg">
+              {PROFILE.serviceSubheadline}
             </p>
           </div>
 
