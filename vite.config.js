@@ -125,8 +125,8 @@ const prerenderRoutesPlugin = () => ({
           `<meta property="og:url" content="${canonical}" />`
         )
         .replace(
-          /<h1>[\s\S]*?<\/h1>/,
-          `<h1>${escapeHtml(route.heading)}</h1>\n        <p>${escapeHtml(route.summary)}</p>`
+          /<h1[^>]*>[\s\S]*?<\/h1>/,
+          `<h1 style="font-size: 2.5rem; font-weight: 800; line-height: 1.1">${escapeHtml(route.heading)}</h1>\n        <p style="font-size: 1rem">${escapeHtml(route.summary)}</p>`
         );
 
       const routeDir = path.join(distDir, route.slug);
