@@ -68,8 +68,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-git-github.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/df9793e53b8983aa8f9ec5c773e12ad931a037e107e2c93aa17c0e60faf45679',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'Branching workflows, pull requests, merge conflict resolution, and collaborative GitHub repository management.',
   },
@@ -83,8 +82,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-databases.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/9d0d449bfbd7bb21829026df3b6e5b6c5d444995e4a63f8791541c2dd1f6f09b',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'Relational tables, entity relationships, primary/foreign keys, database normalization, and SQL querying.',
   },
@@ -98,8 +96,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-react.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/a983c09fb14a5f74de208ddcd40734150a23cd74bc0cc3b4f887ac41f9bdcf9e',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'React component composition, hooks, state management, JSX patterns, and modern frontend architecture.',
   },
@@ -113,8 +110,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-html-css-js.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/2e503122838712e52e1fcd40fd5821e04f4bcb809c6b38faca5c81098f567010',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'Core semantic HTML structure, responsive CSS layout techniques, and interactive JavaScript DOM programming.',
   },
@@ -128,8 +124,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-python-trees.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/e32ff8ab5a14c44d8be4f5d7f9e421e915d054085d3f8b7976b74276930f0e30',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'Binary search trees, recursive traversal algorithms, node balancing, and hierarchical data representation.',
   },
@@ -143,8 +138,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-python-recursion.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/d20a52a2fd5a979bd0fafc04f9b12a3a6581a52a6f33713718822e2832e75644',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'Base cases, call-stack mechanics, memoization, and recursive problem decomposition in Python.',
   },
@@ -158,8 +152,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-python-stacks.jpg',
     width: 899,
     height: 720,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/f6eec956f7891b94823b8f166f81414c211dab988891c16aa36012698a783fd9',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'LIFO/FIFO abstract data types, double-ended queues, and linear structure operations in Python.',
   },
@@ -187,8 +180,7 @@ export const CERTIFICATIONS = [
     image: 'certs/linkedin-python-linked-lists.png',
     width: 1000,
     height: 717,
-    visitUrl:
-      'https://www.linkedin.com/learning/certificates/cb6f77e1d7e74b38683c198763010ae9266d8ac849f5e107146fee2635a2ddf7',
+    visitUrl: LINKEDIN_CERTS_PROFILE,
     summary:
       'Node implementation, pointer traversal, insertion/deletion complexity, and singly/doubly linked list structures.',
   },

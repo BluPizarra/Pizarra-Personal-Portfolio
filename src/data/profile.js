@@ -21,7 +21,7 @@ export const PROFILE = {
   languages: ['English (Fluent)', 'Filipino (Native)'],
   serviceHeadline: 'Frontend Engineering, Database Modeling & Embedded Systems',
   serviceSubheadline:
-    'Building accessible React web interfaces, normalized MySQL architectures, Python graph tools, and 74xx digital hardware systems.',
+    'Building accessible React web interfaces, normalized MySQL architectures, Python graph tools, and digital hardware systems.',
 };
 
 export const SERVICES_OFFERED = [
