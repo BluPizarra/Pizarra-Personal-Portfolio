@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "owner": {
+    "name": "Bludylan Cyrus A. Pizarra",
+    "handle": "@BluPizarra",
+    "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/"
+  },
+  "resources": [
+    {
+      "type": "llms-txt",
+      "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/llms.txt",
+      "description": "Concise overview of Bludylan Cyrus Pizarra's developer portfolio and canonical URLs."
+    },
+    {
+      "type": "llms-full-txt",
+      "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/llms-full.txt",
+      "description": "Complete profile, projects, research PDFs, and certifications in plain Markdown."
+    },
+    {
+      "type": "sitemap",
+      "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/sitemap.xml",
+      "description": "XML sitemap of all portfolio pages and public research PDFs."
+    },
+    {
+      "type": "resume",
+      "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/Bludylan_Cyrus_Pizarra_Resume.pdf",
+      "description": "Official PDF resume of Bludylan Cyrus Pizarra."
+    }
+  ]
+}

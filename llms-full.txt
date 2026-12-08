@@ -1,0 +1,48 @@
+# Bludylan Cyrus Pizarra — Complete Developer & Academic Profile
+
+Canonical URL: https://blupizarra.github.io/Pizarra-Personal-Portfolio/
+Last Updated: 2026-12-08
+
+## Biography
+
+Bludylan Cyrus A. Pizarra (commonly searched as Bludylan Cyrus Pizarra, GitHub handle @BluPizarra) is a second-year Bachelor of Science in Information Technology student at Asia Pacific College (Magallanes, Makati City, Philippines) maintaining a 3.79 GPA with expected graduation in 2029. He graduated Senior High School (STEM Strand, With Honors) from Taguig Science High School in 2025. He speaks English (Fluent) and Filipino (Native).
+
+## Core Services & Technical Stack
+
+1. Web & React Interface Development: React 19, Vite, JavaScript (ES6+), Tailwind CSS, Sass/SCSS, Bootstrap 5.3, HTML5, CSS3.
+2. UI/UX & Accessibility: Figma wireframing, WCAG AA contrast verification, keyboard navigation, focus traps, responsive breakpoints.
+3. Relational Databases & Algorithms: MySQL Third Normal Form (3NF) schema design, Entity-Relationship modeling, Python (Dijkstra shortest-path graph routing with heapq, CLI tools), Java (OOP inventory systems).
+4. Embedded Systems & Digital Logic: Arduino Uno (C++, PWM, ADC, I2C LCD, L293D H-bridge), 74xx TTL logic gates (7404, 7408, 7411, 7421, 7432), Karnaugh map minimization.
+
+## Selected Software & Hardware Projects
+
+- Pizarra Personal Portfolio (SPA) — WEBPROG: Multi-page React 19, Vite, Tailwind CSS, Sass, and React Router portfolio synced with the GitHub API. Repo: https://github.com/BluPizarra/Pizarra-Personal-Portfolio
+- Shadecoded — USERDES: Cross-brand foundation shade matching prototype mapping 15 skin-tone rows across 5 brands with a 2400K to 5500K lighting simulator. Live: https://blupizarra.github.io/Shadecoded/
+- Shadecoded (Bootstrap Edition) — WEBPROG: Responsive rebuild using Bootstrap 5.3. Live: https://blupizarra.github.io/Shadecoded-Bootstrap/
+- Blu Travel & Nightlife Journal — WEBPROG: Responsive Philippine travel and Manila nightlife journal. Live: https://blupizarra.github.io/Blu-Travel-and-Nightlife-Journal/
+- Travel Route Planner — DASTRUC: Python CLI transit planner implementing Dijkstra's shortest-path algorithm with adjacency-list graphs and JSON persistence. Repo: https://github.com/BluPizarra/DASTRUC-Travel-Route-Planner
+- WasteNotApp — INPROLA: Console-based Java OOP food inventory tracker with automated expiry alerts and sorting. Repo: https://github.com/BluPizarra/WasteNotApp
+- 5x5 Electronic Parol LED Sequencer — COMPORG: 16-state digital logic sequencer using an Arduino Uno 4-bit counter driving 74xx TTL logic gates and a 25-LED matrix. Repo: https://github.com/BluPizarra/finals-comporg
+
+## Completed Research Papers (Public PDFs)
+
+1. The Meta Trap: Regression Modeling of Draft Priority Index Against Empirical Win Rates in Mobile Legends: Bang Bang (Asia Pacific College, October 2026) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/the-meta-trap.pdf
+2. Is Volleyball Safe on School Grounds? Analyzing Trajectory and Risk Through Mathematics (Asia Pacific College, April 2026) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/volleyball-trajectory-safety.pdf
+3. CARE-Bot: Clinical Assistance and Reliance Escort Robot (Taguig Science High School, March 2025) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/care-bot-paper.pdf
+4. MediGO: Enhancing Patient Care with Intelligent Automation (Taguig Science High School, 2025) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/medigo-business-plan.pdf
+5. Singkamas (Pachyrhizus erosus) Plant Extract as Coagulant in Carwash Wastewater Treatment (Taguig Science High School, December 2024) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/singkamas-wastewater.pdf
+6. Sipag at Tiyaga: Lived Experiences of Working Students in Balancing their Academic and Work Life at Polytechnic University of the Philippines (Taguig Science High School, May 2024) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/sipag-at-tiyaga.pdf
+
+## Verified Certifications (18 Total)
+
+- Microsoft Learn (4): SC-900T00 Security/Compliance/Identity Concepts, Microsoft Entra, Microsoft Security Solutions, Microsoft Purview.
+- LinkedIn Learning (10): Learning Git and GitHub, Programming Foundations: Databases, React, HTML/CSS/JS, Python Data Structures (Stacks, Linked Lists, Recursion, Trees), Learning Python, Python for Non-Programmers.
+- DataCamp (3): Introduction to Python, Intermediate Python, Introduction to Data Science.
+- The Linux Foundation (1): LFS101 Introduction to Linux.
+
+## Contact
+
+- Email: bludylanp@gmail.com
+- GitHub: https://github.com/BluPizarra
+- LinkedIn: https://www.linkedin.com/in/bludylan-cyrus-pizarra-a48434378
+- Resume PDF: https://blupizarra.github.io/Pizarra-Personal-Portfolio/Bludylan_Cyrus_Pizarra_Resume.pdf

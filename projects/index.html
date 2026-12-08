@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Bludylan Cyrus Pizarra</title>
+    <meta name="description" content="Software, web development, algorithm, and embedded hardware projects by Bludylan Cyrus Pizarra (@BluPizarra), synced with GitHub." />
+    <meta name="author" content="Bludylan Cyrus A. Pizarra" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://blupizarra.github.io/Pizarra-Personal-Portfolio/projects" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Bludylan Cyrus Pizarra" />
+    <meta property="og:title" content="Projects | Bludylan Cyrus Pizarra" />
+    <meta property="og:description" content="Software, web development, algorithm, and embedded hardware projects by Bludylan Cyrus Pizarra (@BluPizarra), synced with GitHub." />
+    <meta property="og:url" content="https://blupizarra.github.io/Pizarra-Personal-Portfolio/projects" />
+    <meta
+      property="og:image"
+      content="https://blupizarra.github.io/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Portrait of Bludylan Cyrus Pizarra"
+    />
+    <meta property="profile:first_name" content="Bludylan Cyrus" />
+    <meta property="profile:last_name" content="Pizarra" />
+    <meta property="profile:username" content="BluPizarra" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Bludylan Cyrus Pizarra | Software &amp; Web Developer Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Official portfolio of Bludylan Cyrus Pizarra (@BluPizarra): React SPAs, MySQL database schemas, Python graph algorithms, research papers, and 18 verified certifications."
+    />
+    <meta
+      name="twitter:image"
+      content="https://blupizarra.github.io/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+    />
+
+    <!-- Discovery & Agent Catalog Links -->
+    <link rel="icon" type="image/png" href="/Pizarra-Personal-Portfolio/favicon.png" />
+    <link rel="apple-touch-icon" href="/Pizarra-Personal-Portfolio/apple-touch-icon.png" />
+    <link
+      rel="sitemap"
+      type="application/xml"
+      title="Sitemap"
+      href="/Pizarra-Personal-Portfolio/sitemap.xml"
+    />
+    <link
+      rel="alternate"
+      type="text/plain"
+      title="LLMs Context"
+      href="/Pizarra-Personal-Portfolio/llms.txt"
+    />
+    <link
+      rel="ai-catalog"
+      type="application/json"
+      href="/Pizarra-Personal-Portfolio/.well-known/ai-catalog.json"
+    />
+
+    <!-- Hero Portrait Preload -->
+    <link
+      rel="preload"
+      as="image"
+      href="/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+      fetchpriority="high"
+    />
+
+    <!-- Synchronous Theme Init Before First Paint -->
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('pizarra_portfolio_theme');
+          var dark =
+            saved === 'dark' ||
+            (saved !== 'light' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
+    <script>
+      // Restore clean path when redirected from GitHub Pages 404.html
+      (function (loc) {
+        if (loc.search[1] === '/') {
+          var decoded = loc.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(
+            null,
+            null,
+            loc.pathname.slice(0, -1) + decoded + loc.hash
+          );
+        }
+      })(window.location);
+    </script>
+
+    <!-- Critical First-Paint Shell Styles (eliminates FOUC before JS/CSS chunks finish) -->
+    <style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--bg:#fafafa;--surface:#fff;--surface-alt:#f4f4f5;--rail-bg:#fff;--rail-surface:#f4f4f5;--rail-text:#111;--rail-muted:#525252;--rail-border:#e5e5e5;--text:#111;--text-muted:#525252;--heading:#0a0a0a;--accent:#111;--accent-contrast:#fff;--border:#e5e5e5;--control-border:#737373}[data-theme=dark]{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--bg:#0a0a0a;--surface:#141414;--surface-alt:#1f1f1f;--rail-bg:#0a0a0a;--rail-surface:#1f1f1f;--rail-text:#fafafa;--rail-muted:#a3a3a3;--rail-border:#262626;--text:#fafafa;--text-muted:#a3a3a3;--heading:#fff;--accent:#fafafa;--accent-contrast:#0a0a0a;--border:#262626;--control-border:#737373}html,body{background-color:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;margin:0;font-family:"Source Sans 3",Segoe UI,system-ui,-apple-system,sans-serif;line-height:1.6}.shell-wrap{background:var(--bg);min-height:100dvh;color:var(--text)}.shell-mobile-bar{background:var(--rail-bg);border-bottom:1px solid var(--rail-border);justify-content:space-between;align-items:center;min-height:58px;padding:.5rem 1rem;display:flex}.shell-rail{display:none}.shell-main-col{flex-direction:column;min-height:100dvh;display:flex}.shell-main{box-sizing:border-box;width:100%;max-width:72rem;margin:0 auto;padding:1.5rem 1rem 4rem}.shell-hero-grid{grid-template-columns:1fr;gap:1.5rem;display:grid}.shell-card{background:var(--surface);border:1px solid var(--border);border-radius:.5rem;padding:1.5rem}.shell-h1{letter-spacing:-.025em;color:var(--heading);margin:.75rem 0 0;font-family:Archivo,Segoe UI,system-ui,sans-serif;font-size:clamp(1.9rem,1.4rem + 2.1vw,3rem);font-weight:800;line-height:1.08}.shell-h2{color:var(--heading);margin:0;font-family:Archivo,Segoe UI,system-ui,sans-serif;font-size:clamp(1.35rem,1.15rem + .8vw,1.85rem);font-weight:700;line-height:1.2}.shell-btn{border:1px solid var(--control-border);min-height:44px;color:var(--text);background:0 0;border-radius:.375rem;justify-content:center;align-items:center;padding:0 1.25rem;font-size:.95rem;font-weight:600;text-decoration:none;display:inline-flex}.shell-btn-primary{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}.shell-nav-link{min-height:44px;color:var(--rail-text);border-radius:.375rem;align-items:center;padding:0 .85rem;font-size:.92rem;font-weight:600;text-decoration:none;display:flex}@media (width>=1024px){.shell-mobile-bar{display:none}.shell-rail{inset-block:0;background:var(--rail-bg);border-right:1px solid var(--rail-border);box-sizing:border-box;flex-direction:column;width:16.5rem;display:flex;position:fixed;left:0}.shell-main-col{padding-left:16.5rem}.shell-main{padding:2rem 2rem 4rem}.shell-hero-grid{grid-template-columns:7fr 5fr}}</style>
+
+    <!-- Non-Render-Blocking Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
+
+    <!-- Structured Data (Person, ProfilePage, WebSite, FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#person",
+            "name": "Bludylan Cyrus Pizarra",
+            "givenName": "Bludylan Cyrus",
+            "familyName": "Pizarra",
+            "alternateName": [
+              "Bludylan Cyrus A. Pizarra",
+              "BluPizarra",
+              "Blu Pizarra"
+            ],
+            "jobTitle": "BS Information Technology Undergraduate & Web Developer",
+            "description": "Second-year BS Information Technology undergraduate at Asia Pacific College (3.79 GPA, expected 2029) specializing in React single-page applications, WCAG-accessible UI systems, normalized MySQL databases, Python graph algorithms, and Arduino + 74xx digital logic hardware.",
+            "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/",
+            "image": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/profile-portrait.jpg",
+            "email": "mailto:bludylanp@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Taguig City",
+              "addressRegion": "Metro Manila",
+              "addressCountry": "PH"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Asia Pacific College",
+              "sameAs": "https://www.apc.edu.ph/"
+            },
+            "alumniOf": {
+              "@type": "HighSchool",
+              "name": "Taguig Science High School"
+            },
+            "knowsLanguage": ["English", "Filipino"],
+            "knowsAbout": [
+              "React",
+              "Vite",
+              "Tailwind CSS",
+              "JavaScript",
+              "MySQL",
+              "Python",
+              "Java",
+              "WCAG Accessibility",
+              "Arduino",
+              "74xx TTL Digital Logic"
+            ],
+            "sameAs": [
+              "https://github.com/BluPizarra",
+              "https://www.linkedin.com/in/bludylan-cyrus-pizarra-a48434378",
+              "https://blupizarra.github.io/MOBPROG-PERSONAL-PROFILE/",
+              "https://blupizarra.github.io/Shadecoded/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#website",
+            "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/",
+            "name": "Bludylan Cyrus Pizarra | Developer Portfolio",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#profilepage",
+            "url": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/",
+            "name": "Bludylan Cyrus Pizarra | Software & Web Developer Portfolio",
+            "isPartOf": {
+              "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#website"
+            },
+            "mainEntity": {
+              "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#person"
+            },
+            "dateCreated": "2026-12-08T00:00:00+08:00",
+            "dateModified": "2026-12-08T12:15:00+08:00"
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://blupizarra.github.io/Pizarra-Personal-Portfolio/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Bludylan Cyrus Pizarra?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bludylan Cyrus A. Pizarra (@BluPizarra) is a 2nd Year BS Information Technology student at Asia Pacific College in Makati City, Philippines (3.79 GPA, expected graduation 2029) and a With Honors graduate of Taguig Science High School. He builds React + Vite web applications, WCAG-accessible UI prototypes, normalized MySQL (3NF) databases, Python graph tools, and Arduino + 74xx digital logic circuits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What development services can Bludylan Cyrus Pizarra offer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "He builds React and Tailwind single-page web applications, WCAG-accessible UI prototypes, normalized MySQL (3NF) database schemas, Python graph algorithms, and Arduino + 74xx digital logic circuits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where are his research papers and technical certifications listed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "His six completed academic research manuscripts (PDF) are published on the Research page, and his 18 verified certifications from Microsoft Learn, LinkedIn Learning, The Linux Foundation (LFS101), and DataCamp are listed on the Certifications page."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/Pizarra-Personal-Portfolio/assets/index-BkK_rWVs.js"></script>
+    <link rel="modulepreload" crossorigin href="/Pizarra-Personal-Portfolio/assets/rolldown-runtime-Dl_DZoUm.js">
+    <link rel="modulepreload" crossorigin href="/Pizarra-Personal-Portfolio/assets/react-vendor-BNtoaJeo.js">
+    <link rel="stylesheet" crossorigin href="/Pizarra-Personal-Portfolio/assets/index-CQcROg5B.css">
+  </head>
+  <body>
+    <div id="root">
+      <!-- Styled initial HTML shell for instant first paint and crawler readability (replaced on React mount) -->
+      <div class="shell-wrap">
+        <aside class="shell-rail" aria-label="Sidebar navigation">
+          <div style="border-bottom: 1px solid var(--rail-border); padding: 1rem">
+            <a
+              href="/Pizarra-Personal-Portfolio/"
+              style="display: flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--rail-text); padding: 0.375rem 0.5rem; border-radius: 0.375rem; background: var(--rail-surface)"
+            >
+              <img
+                src="/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+                alt="Portrait of Bludylan Cyrus Pizarra"
+                width="36"
+                height="36"
+                style="width: 36px; height: 36px; border-radius: 9999px; object-fit: cover; border: 1px solid var(--border)"
+              />
+              <span style="min-width: 0; line-height: 1.2">
+                <span style="display: block; font-size: 0.875rem; font-weight: 700">Bludylan Cyrus Pizarra</span>
+                <span style="display: block; font-family: monospace; font-size: 11px; color: var(--rail-muted)">Overview · @BluPizarra</span>
+              </span>
+            </a>
+          </div>
+          <nav aria-label="Primary pages" style="flex: 1; padding: 1rem 0.875rem">
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/gear">Gear</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/gallery">Gallery</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/research">Research</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/projects">Projects</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/stack">Stack</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/certifications">Certifications</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/experience">Experience</a>
+            <a class="shell-nav-link" href="/Pizarra-Personal-Portfolio/contact">Contact</a>
+          </nav>
+          <div style="border-top: 1px solid var(--rail-border); padding: 0.875rem; font-size: 0.75rem; color: var(--rail-muted)">
+            <a href="mailto:bludylanp@gmail.com" style="color: var(--rail-text); font-weight: 600">bludylanp@gmail.com</a>
+          </div>
+        </aside>
+
+        <header class="shell-mobile-bar">
+          <a
+            href="/Pizarra-Personal-Portfolio/"
+            style="display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--rail-text); font-weight: 700; font-size: 0.875rem"
+          >
+            <img
+              src="/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+              alt="Portrait of Bludylan Cyrus Pizarra"
+              width="36"
+              height="36"
+              style="width: 36px; height: 36px; border-radius: 9999px; object-fit: cover; border: 1px solid var(--border)"
+            />
+            <span>Bludylan Cyrus Pizarra</span>
+          </a>
+        </header>
+
+        <div class="shell-main-col">
+          <main class="shell-main">
+            <section class="shell-hero-grid" aria-labelledby="hero-heading-initial">
+              <div class="shell-card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem">
+                <div>
+                  <p style="margin: 0; font-family: monospace; font-size: 0.875rem; color: var(--text-muted)">
+                    Bludylan Cyrus A. Pizarra · BS Information Technology Undergraduate
+                  </p>
+                  <h1 class="shell-h1">Projects by Bludylan Cyrus Pizarra</h1>
+                  <p style="margin: 0.75rem 0 0; font-size: 1rem">Explore web applications (Shadecoded, Pizarra Personal Portfolio, Blu Travel &amp; Nightlife Journal), Python Dijkstra route planners, Java OOP tools, and Arduino + 74xx digital logic circuits.</p>
+                  <p style="margin: 1rem 0 0; max-width: 60ch; font-size: 1rem; color: var(--text)">
+                    Building accessible React web interfaces, normalized MySQL
+                    architectures, Python graph tools, and digital hardware systems.
+                  </p>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem">
+                  <a class="shell-btn shell-btn-primary" href="/Pizarra-Personal-Portfolio/contact">Contact Me</a>
+                  <a class="shell-btn" href="/Pizarra-Personal-Portfolio/Bludylan_Cyrus_Pizarra_Resume.pdf">Download Resume</a>
+                  <a class="shell-btn" href="/Pizarra-Personal-Portfolio/projects">Browse Projects</a>
+                  <a class="shell-btn" href="https://www.linkedin.com/in/bludylan-cyrus-pizarra-a48434378">LinkedIn</a>
+                </div>
+              </div>
+
+              <aside class="shell-card" aria-label="Academic Profile Summary">
+                <div style="display: flex; align-items: center; gap: 1rem">
+                  <img
+                    src="/Pizarra-Personal-Portfolio/profile-portrait.jpg"
+                    alt="Bludylan Cyrus Pizarra formal portrait"
+                    width="80"
+                    height="80"
+                    fetchpriority="high"
+                    style="width: 80px; height: 80px; border-radius: 0.375rem; object-fit: cover; object-position: top; border: 1px solid var(--border)"
+                  />
+                  <div>
+                    <p style="margin: 0; font-family: monospace; font-size: 0.75rem; color: var(--text-muted)">Asia Pacific College</p>
+                    <p style="margin: 0.2rem 0; font-weight: 700; color: var(--heading)">BS Information Technology Undergraduate</p>
+                    <p style="margin: 0; font-family: monospace; font-size: 0.75rem; font-weight: 600">GPA 3.79 · Expected 2029</p>
+                  </div>
+                </div>
+                <div style="margin-top: 1.25rem; border-top: 1px solid var(--border); padding-top: 1rem; font-size: 0.875rem">
+                  <p style="margin: 0 0 0.5rem"><strong>Campus &amp; Location:</strong> Magallanes, Makati City · Taguig City, Metro Manila, Philippines</p>
+                  <p style="margin: 0 0 0.5rem"><strong>Secondary Education:</strong> Taguig Science High School (Senior High School, With Honors)</p>
+                  <p style="margin: 0"><strong>Languages:</strong> English (Fluent) · Filipino (Native)</p>
+                </div>
+              </aside>
+            </section>
+
+            <section style="margin-top: 2rem" aria-labelledby="services-heading-initial">
+              <div style="border-bottom: 1px solid var(--border); padding-bottom: 0.75rem">
+                <h2 id="services-heading-initial" class="shell-h2">Services &amp; Capabilities</h2>
+                <p style="margin: 0.25rem 0 0; font-size: 0.875rem; color: var(--text-muted)">
+                  What I build for academic teams, web engineering projects, and technical internships.
+                </p>
+              </div>
+            </section>
+          </main>
+        </div>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+  </body>
+</html>

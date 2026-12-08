@@ -1,0 +1,28 @@
+# Bludylan Cyrus Pizarra
+
+> Official developer portfolio of Bludylan Cyrus A. Pizarra (@BluPizarra), a BS Information Technology undergraduate at Asia Pacific College (Makati City, Philippines; 3.79 GPA, expected 2029) and With Honors graduate of Taguig Science High School.
+
+## Identity & Contact
+
+- Full Name: Bludylan Cyrus A. Pizarra (Bludylan Cyrus Pizarra)
+- Handle: @BluPizarra
+- Location: Taguig City, Metro Manila, Philippines
+- Institution: Asia Pacific College, School of Computing and Information Technologies
+- Email: bludylanp@gmail.com
+- GitHub: https://github.com/BluPizarra
+- LinkedIn: https://www.linkedin.com/in/bludylan-cyrus-pizarra-a48434378
+- Resume PDF: https://blupizarra.github.io/Pizarra-Personal-Portfolio/Bludylan_Cyrus_Pizarra_Resume.pdf
+
+## Portfolio Sections
+
+- [Overview](https://blupizarra.github.io/Pizarra-Personal-Portfolio/): Profile summary, services offered, academic standing, and live GitHub contribution graph.
+- [Projects](https://blupizarra.github.io/Pizarra-Personal-Portfolio/projects): Curated web, algorithm, and embedded hardware projects synced with the GitHub API.
+- [Research](https://blupizarra.github.io/Pizarra-Personal-Portfolio/research): Six completed academic research papers (PDF) covering quantitative regression, kinematics, hospital robotics, environmental STEM, and qualitative education studies.
+- [Certifications](https://blupizarra.github.io/Pizarra-Personal-Portfolio/certifications): Eighteen verified credentials from Microsoft Learn, LinkedIn Learning, DataCamp, and The Linux Foundation.
+- [Experience & Skills](https://blupizarra.github.io/Pizarra-Personal-Portfolio/experience): Academic timeline and engineering competencies.
+- [Technical Stack](https://blupizarra.github.io/Pizarra-Personal-Portfolio/stack): React 19, Vite, Tailwind CSS, Sass, MySQL, Python, Java, Arduino Uno, and 74xx TTL logic.
+- [Contact](https://blupizarra.github.io/Pizarra-Personal-Portfolio/contact): Direct channels and validated inquiry composer.
+
+## Full Context
+
+- [Complete Site Profile (llms-full.txt)](https://blupizarra.github.io/Pizarra-Personal-Portfolio/llms-full.txt)
