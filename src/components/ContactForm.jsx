@@ -242,7 +242,7 @@ const ContactForm = () => {
 
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
-                  <Label htmlFor="contact-name">Full Name (required)</Label>
+                  <Label htmlFor="contact-name">Full Name *</Label>
                   <Input
                     ref={nameInputRef}
                     id="contact-name"
@@ -267,7 +267,7 @@ const ContactForm = () => {
                 </div>
 
                 <div>
-                  <Label htmlFor="contact-email">Email Address (required)</Label>
+                  <Label htmlFor="contact-email">Email Address *</Label>
                   <Input
                     ref={emailInputRef}
                     id="contact-email"
@@ -334,7 +334,7 @@ const ContactForm = () => {
               </div>
 
               <div>
-                <Label htmlFor="contact-message">Message (required)</Label>
+                <Label htmlFor="contact-message">Message *</Label>
                 <Textarea
                   ref={messageInputRef}
                   id="contact-message"

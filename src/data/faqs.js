@@ -33,6 +33,6 @@ export const PORTFOLIO_FAQS = [
     id: 'faq-contact',
     question: 'How can recruiters or collaborators email you?',
     answer:
-      'Click bludylanp@gmail.com in the sidebar, Email Me on the Overview page, or open Contact to draft a validated message that launches your email client or copies the address directly.',
+      'Click bludylanp@gmail.com in the sidebar, Contact Me on the Overview page, or open Contact to draft a validated message that launches your email client or copies the address directly.',
   },
 ];

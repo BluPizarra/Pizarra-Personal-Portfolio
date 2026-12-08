@@ -16,6 +16,49 @@ const CATEGORIES = [
 
 const GITHUB_API_URL =
   'https://api.github.com/users/BluPizarra/repos?sort=updated&per_page=30';
+const GITHUB_CACHE_KEY = 'pizarra_github_repos_cache_v1';
+const GITHUB_CACHE_TTL_MS = 30 * 60 * 1000;
+
+const readCachedRepos = (allowStale = false) => {
+  try {
+    const raw = window.localStorage.getItem(GITHUB_CACHE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed?.repos) || typeof parsed?.syncedAt !== 'number') {
+      return null;
+    }
+    if (!allowStale && Date.now() - parsed.syncedAt > GITHUB_CACHE_TTL_MS) {
+      return null;
+    }
+    return parsed.repos;
+  } catch {
+    return null;
+  }
+};
+
+const writeCachedRepos = (repos) => {
+  try {
+    window.localStorage.setItem(
+      GITHUB_CACHE_KEY,
+      JSON.stringify({ syncedAt: Date.now(), repos })
+    );
+  } catch {
+    // Ignore storage quota or private browsing errors.
+  }
+};
+
+const fetchSnapshotRepos = async () => {
+  try {
+    const response = await fetch(`${import.meta.env.BASE_URL}github-repos.json`, {
+      cache: 'no-cache',
+    });
+    if (!response.ok) return null;
+    const data = await response.json();
+    return Array.isArray(data) ? data : null;
+  } catch {
+    return null;
+  }
+};
 
 const CloseXIcon = () => (
   <svg
@@ -109,30 +152,81 @@ const ProjectsSection = () => {
   const [projects, setProjects] = useState(() => mergeGithubWithCurated([]));
   const [status, setStatus] = useState('loading');
   const [errorMsg, setErrorMsg] = useState('');
+  const [syncNotice, setSyncNotice] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('All');
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedProject, setSelectedProject] = useState(null);
   const [isPending, startTransition] = useTransition();
   const searchInputRef = useRef(null);
 
-  const loadRepos = useCallback(async () => {
-    setStatus('loading');
+  const loadRepos = useCallback(async (forceRefresh = false) => {
     setErrorMsg('');
+    setSyncNotice('');
+
+    if (!forceRefresh) {
+      const freshCache = readCachedRepos(false);
+      if (freshCache) {
+        setProjects(mergeGithubWithCurated(freshCache));
+        setStatus('ready');
+        return;
+      }
+    }
+
+    setStatus('loading');
+
+    const loadFallbackCatalog = async (noticeText) => {
+      const staleCache = readCachedRepos(true);
+      const snapshotRepos = staleCache || (await fetchSnapshotRepos());
+      if (snapshotRepos) {
+        setProjects(mergeGithubWithCurated(snapshotRepos));
+        setStatus('ready');
+        if (forceRefresh && noticeText) {
+          setSyncNotice(noticeText);
+        }
+        return true;
+      }
+      return false;
+    };
 
     try {
       const response = await fetch(GITHUB_API_URL, {
         headers: { Accept: 'application/vnd.github+json' },
       });
+
+      if (response.status === 403 || response.status === 429) {
+        const usedFallback = await loadFallbackCatalog(
+          'GitHub API rate limit reached on this network. Showing verified repository snapshot.'
+        );
+        if (!usedFallback) {
+          setProjects(mergeGithubWithCurated([]));
+          setStatus('ready');
+          if (forceRefresh) {
+            setSyncNotice(
+              'GitHub API rate limit reached on this network. Showing verified local repository catalog.'
+            );
+          }
+        }
+        return;
+      }
+
       if (!response.ok) {
         throw new Error(`GitHub API responded with status ${response.status}.`);
       }
+
       const data = await response.json();
       if (!Array.isArray(data)) {
         throw new Error('Unexpected response format from GitHub API.');
       }
+
+      writeCachedRepos(data);
       setProjects(mergeGithubWithCurated(data));
       setStatus('ready');
     } catch (err) {
+      const usedFallback = await loadFallbackCatalog(
+        'Live GitHub sync is currently unreachable. Showing verified repository snapshot.'
+      );
+      if (usedFallback) return;
+
       setErrorMsg(
         err instanceof Error
           ? err.message
@@ -144,7 +238,7 @@ const ProjectsSection = () => {
   }, []);
 
   useEffect(() => {
-    loadRepos();
+    loadRepos(false);
   }, [loadRepos]);
 
   const handleCategoryChange = (nextCategory) => {
@@ -196,7 +290,7 @@ const ProjectsSection = () => {
           <span className="font-mono text-xs text-[var(--text-muted)] tabular-nums">
             {visibleProjects.length} of {projects.length} shown
           </span>
-          <Button variant="outline" size="sm" onClick={loadRepos} disabled={status === 'loading'}>
+          <Button variant="outline" size="sm" onClick={() => loadRepos(true)} disabled={status === 'loading'}>
             {status === 'loading' ? 'Syncing...' : 'Refresh GitHub'}
           </Button>
         </div>
@@ -211,6 +305,15 @@ const ProjectsSection = () => {
         </div>
       )}
 
+      {status === 'ready' && syncNotice && (
+        <div
+          role="status"
+          className="rounded-md border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-sm text-[var(--text-muted)]"
+        >
+          {syncNotice}
+        </div>
+      )}
+
       {status === 'error' && (
         <div
           role="alert"
@@ -219,7 +322,7 @@ const ProjectsSection = () => {
           <span>
             Live GitHub sync unavailable ({errorMsg}). Showing verified local repository catalog instead.
           </span>
-          <Button variant="outline" size="sm" onClick={loadRepos}>
+          <Button variant="outline" size="sm" onClick={() => loadRepos(true)}>
             Retry Sync
           </Button>
         </div>

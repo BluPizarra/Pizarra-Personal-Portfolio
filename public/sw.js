@@ -1,5 +1,5 @@
 const CACHE_NAME = 'pizarra-portfolio-v1';
-const BASE_PATH = '/Pizarra-Personal-Portfolio/';
+const BASE_PATH = new URL('./', self.location.href).pathname;
 const PRECACHE_URLS = [
   BASE_PATH,
   `${BASE_PATH}index.html`,

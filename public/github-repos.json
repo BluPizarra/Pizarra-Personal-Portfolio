@@ -1,0 +1,282 @@
+﻿[
+    {
+        "name":  "MOBPROG-PERSONAL-PROFILE",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "JavaScript",
+        "pushed_at":  "2026-12-08T05:36:30Z",
+        "html_url":  "https://github.com/BluPizarra/MOBPROG-PERSONAL-PROFILE",
+        "homepage":  "https://mobprog-personalprofile.vercel.app",
+        "description":  "Personal developer portfolio SPA built with React, Vite, and Tailwind CSS for IT252 Mobile Programming.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "Pizarra-Personal-Portfolio",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "JavaScript",
+        "pushed_at":  "2026-12-08T04:52:18Z",
+        "html_url":  "https://github.com/BluPizarra/Pizarra-Personal-Portfolio",
+        "homepage":  null,
+        "description":  "Personal developer portfolio SPA for Bludylan Cyrus Pizarra built with React, Vite, and Tailwind CSS.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "DC-MOTOR-SPEED-CONTROL",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "C++",
+        "pushed_at":  "2026-12-05T09:55:13Z",
+        "html_url":  "https://github.com/BluPizarra/DC-MOTOR-SPEED-CONTROL",
+        "homepage":  null,
+        "description":  "Arduino potentiometer-controlled DC motor speed controller using PWM and an L293D H-bridge driver (PEMBEDS).",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "DHT11-LCD-MONITOR",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "C++",
+        "pushed_at":  "2026-12-05T09:53:34Z",
+        "html_url":  "https://github.com/BluPizarra/DHT11-LCD-MONITOR",
+        "homepage":  null,
+        "description":  "Arduino DHT11 temperature and humidity monitor with min/max Celsius tracking on a 16x2 I2C LCD (PEMBEDS).",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "PHOTORESISTOR",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "C++",
+        "pushed_at":  "2026-12-05T09:47:10Z",
+        "html_url":  "https://github.com/BluPizarra/PHOTORESISTOR",
+        "homepage":  null,
+        "description":  "Arduino LDR Photoresistor ambient light monitor driving two LEDs on pins 12 and 8 from analog input A5 (PEMBEDS).",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "LED-DIMMER",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "C++",
+        "pushed_at":  "2026-12-05T09:42:48Z",
+        "html_url":  "https://github.com/BluPizarra/LED-DIMMER",
+        "homepage":  null,
+        "description":  "Arduino LED Dimmer using analog input on A0 and PWM output on digital pin 6 (PEMBEDS).",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "PersonalProfile-MOBPROG",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "JavaScript",
+        "pushed_at":  "2026-12-02T15:48:15Z",
+        "html_url":  "https://github.com/BluPizarra/PersonalProfile-MOBPROG",
+        "homepage":  null,
+        "description":  "Personal academic and developer portfolio built with React 19, Vite, Tailwind CSS, and Sass.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "WEBPROG-IT252",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "JavaScript",
+        "pushed_at":  "2026-12-03T09:08:19Z",
+        "html_url":  "https://github.com/BluPizarra/WEBPROG-IT252",
+        "homepage":  null,
+        "description":  null,
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "Mini-Expense-Tracker",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "HTML",
+        "pushed_at":  "2026-11-24T12:00:55Z",
+        "html_url":  "https://github.com/BluPizarra/Mini-Expense-Tracker",
+        "homepage":  "https://blupizarra.github.io/Mini-Expense-Tracker/",
+        "description":  "Mini Expense Tracker — Vanilla JavaScript app using ES6 functions, destructuring, spread operator, and array methods (.filter, .map, .reduce).",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "Rainbow-Poem",
+        "fork":  true,
+        "stargazers_count":  0,
+        "language":  "HTML",
+        "pushed_at":  "2026-11-19T10:31:13Z",
+        "html_url":  "https://github.com/BluPizarra/Rainbow-Poem",
+        "homepage":  null,
+        "description":  "This is a repo for my poem.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "MOBPROG-IT252-react-w3schools",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "CSS",
+        "pushed_at":  "2026-12-02T15:48:11Z",
+        "html_url":  "https://github.com/BluPizarra/MOBPROG-IT252-react-w3schools",
+        "homepage":  "https://blupizarra.github.io/MOBPROG-IT252-react-w3schools/",
+        "description":  "Interactive React.js laboratory \u0026 learning hub for IT252 Mobile Programming, covering W3Schools React curriculum and LinkedIn Learning React Essential Training.",
+        "topics":  [
+                       "asia-pacific-college",
+                       "it252",
+                       "javascript",
+                       "mobile-programming",
+                       "react",
+                       "reactjs",
+                       "vite",
+                       "w3schools"
+                   ]
+    },
+    {
+        "name":  "Shadecoded-Bootstrap",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "HTML",
+        "pushed_at":  "2026-11-11T12:52:17Z",
+        "html_url":  "https://github.com/BluPizarra/Shadecoded-Bootstrap",
+        "homepage":  null,
+        "description":  "Shadecoded (Bootstrap Edition) — Cross-brand foundation shade intelligence system built with Bootstrap 5.3 for IT252 WEBPROG.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "antigravity-cli-statusline",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "Shell",
+        "pushed_at":  "2026-11-11T03:34:25Z",
+        "html_url":  "https://github.com/BluPizarra/antigravity-cli-statusline",
+        "homepage":  null,
+        "description":  "Cross-platform, real-time status line renderer for Google Antigravity CLI (agy) on Windows, macOS, and Linux.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "finals-comporg",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "CSS",
+        "pushed_at":  "2026-11-11T03:33:44Z",
+        "html_url":  "https://github.com/BluPizarra/finals-comporg",
+        "homepage":  null,
+        "description":  "5x5 Electronic Parol LED Matrix Display Sequencer using Arduino Uno and 74xx TTL Logic (Computer Organization Finals)",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "WasteNotApp",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "Java",
+        "pushed_at":  "2026-11-11T03:32:36Z",
+        "html_url":  "https://github.com/BluPizarra/WasteNotApp",
+        "homepage":  null,
+        "description":  "Waste Not: Food Inventory \u0026 Expiry Tracker - A Java application for tracking food items and reducing waste.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "DASTRUC-Travel-Route-Planner",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "Python",
+        "pushed_at":  "2026-11-11T03:32:00Z",
+        "html_url":  "https://github.com/BluPizarra/DASTRUC-Travel-Route-Planner",
+        "homepage":  null,
+        "description":  "Travel Route Planner using Dijkstra\u0027s Algorithm and Graph Data Structure in Python (DASTRUC Final Task)",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "Profile_Card_Act2",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "HTML",
+        "pushed_at":  "2026-11-11T03:31:28Z",
+        "html_url":  "https://github.com/BluPizarra/Profile_Card_Act2",
+        "homepage":  null,
+        "description":  "A responsive 3-page personal portfolio website built with HTML5, CSS (Box Model \u0026 Flexbox), and a custom slate-blue palette. Includes a profile page, technical skills showcase (robotics, data structures, web dev), and an interactive contact card.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "Blu-Travel-and-Nightlife-Journal",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "HTML",
+        "pushed_at":  "2026-12-06T09:51:06Z",
+        "html_url":  "https://github.com/BluPizarra/Blu-Travel-and-Nightlife-Journal",
+        "homepage":  null,
+        "description":  "BLU TRAVEL AND NIGHTLIFE JOURNAL — Philippine Travel Escapes \u0026 Manila Nightlife. Activity 3 for IT252 WEBPROG.",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "Shadecoded",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  "HTML",
+        "pushed_at":  "2026-11-11T03:29:47Z",
+        "html_url":  "https://github.com/BluPizarra/Shadecoded",
+        "homepage":  "https://blupizarra.github.io/Shadecoded/",
+        "description":  "Shadecoded — Precision cross-brand foundation shade intelligence prototype designed for User Experience Design (USERDES).",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "BluPizarra",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  null,
+        "pushed_at":  "2026-12-07T12:50:55Z",
+        "html_url":  "https://github.com/BluPizarra/BluPizarra",
+        "homepage":  null,
+        "description":  "Special profile repository for Bludylan Cyrus Pizarra (BluPizarra)",
+        "topics":  [
+
+                   ]
+    },
+    {
+        "name":  "My-Poem",
+        "fork":  false,
+        "stargazers_count":  0,
+        "language":  null,
+        "pushed_at":  "2026-11-05T13:16:58Z",
+        "html_url":  "https://github.com/BluPizarra/My-Poem",
+        "homepage":  null,
+        "description":  "Git and GitHub for Poets Tutorial 1.1 - My Poem",
+        "topics":  [
+
+                   ]
+    }
+]

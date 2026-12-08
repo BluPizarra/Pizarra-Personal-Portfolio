@@ -36,7 +36,7 @@ const HeroSection = () => {
               to="/contact"
               className={buttonVariants({ variant: 'primary', size: 'lg' })}
             >
-              Email Me
+              Contact Me
             </Link>
 
             <a

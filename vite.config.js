@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
-const BASE_PATH = '/Pizarra-Personal-Portfolio/';
+const BASE_PATH = process.env.VERCEL ? '/' : '/Pizarra-Personal-Portfolio/';
 const SITE_ORIGIN = 'https://blupizarra.github.io/Pizarra-Personal-Portfolio';
 
 const ROUTE_SNAPSHOTS = [
