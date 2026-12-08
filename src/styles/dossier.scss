@@ -1,0 +1,24 @@
+$tablet-breakpoint: 1024px;
+
+.slate-dossier {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+
+  @media (max-width: $tablet-breakpoint) {
+    padding: 1.25rem;
+  }
+}
+
+.slate-well {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+
+.slate-divider {
+  border-top: 1px solid var(--border);
+}
