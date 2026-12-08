@@ -126,7 +126,7 @@ const prerenderRoutesPlugin = () => ({
         )
         .replace(
           /<h1[^>]*>[\s\S]*?<\/h1>/,
-          `<h1 style="font-size: 2.5rem; font-weight: 800; line-height: 1.1">${escapeHtml(route.heading)}</h1>\n        <p style="font-size: 1rem">${escapeHtml(route.summary)}</p>`
+          `<h1 class="shell-h1">${escapeHtml(route.heading)}</h1>\n                  <p style="margin: 0.75rem 0 0; font-size: 1rem">${escapeHtml(route.summary)}</p>`
         );
 
       const routeDir = path.join(distDir, route.slug);
