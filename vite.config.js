@@ -19,12 +19,12 @@ const ROUTE_SNAPSHOTS = [
   },
   {
     slug: 'research',
-    title: 'Academic Research (6 PDFs) | Bludylan Cyrus Pizarra',
+    title: 'Academic Research (7 PDFs) | Bludylan Cyrus Pizarra',
     description:
-      'Six completed academic research manuscripts by Bludylan Cyrus Pizarra spanning quantitative regression, projectile kinematics, hospital robotics, and environmental STEM.',
+      'Seven academic research manuscripts by Bludylan Cyrus Pizarra spanning user design research, quantitative regression, projectile kinematics, hospital robotics, and environmental STEM.',
     heading: 'Research Papers by Bludylan Cyrus Pizarra',
     summary:
-      'Full PDF manuscripts and findings including The Meta Trap (MLBB regression), Volleyball Trajectory Safety Modeling, CARE-Bot Hospital Escort Robot, MediGO Business Plan, Singkamas Wastewater Coagulant, and Sipag at Tiyaga.',
+      'Full PDF manuscripts and findings including Shadecoded User Design Research, The Meta Trap (MLBB regression), Volleyball Trajectory Safety Modeling, CARE-Bot Hospital Escort Robot, MediGO Business Plan, Singkamas Wastewater Coagulant, and Sipag at Tiyaga.',
   },
   {
     slug: 'certifications',

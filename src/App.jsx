@@ -45,9 +45,9 @@ const ROUTE_META = {
       'Software, web development, algorithm, and embedded hardware projects by Bludylan Cyrus Pizarra (@BluPizarra), synced with GitHub.',
   },
   '/research': {
-    title: 'Academic Research (6 PDFs) | Bludylan Cyrus Pizarra',
+    title: 'Academic Research (7 PDFs) | Bludylan Cyrus Pizarra',
     description:
-      'Six completed academic research manuscripts by Bludylan Cyrus Pizarra spanning quantitative regression, projectile kinematics, hospital robotics, and environmental STEM.',
+      'Seven academic research manuscripts by Bludylan Cyrus Pizarra spanning user design research, quantitative regression, projectile kinematics, hospital robotics, and environmental STEM.',
   },
   '/certifications': {
     title: 'Certifications (18 Verified) | Bludylan Cyrus Pizarra',

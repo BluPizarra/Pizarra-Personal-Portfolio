@@ -1,5 +1,26 @@
 export const RESEARCH_PAPERS = [
   {
+    id: 'shadecoded-userdes-2026',
+    pdfFile: 'research/shadecoded-user-design-research.pdf',
+    title:
+      'User Design Research: Shadecoded (Your Shade, But Make It Perfect)',
+    shortTitle: 'User Design Research: Shadecoded',
+    category: 'UI/UX & User Design',
+    institution: 'Asia Pacific College',
+    course: 'USERDES (User Design Midterm)',
+    date: 'October 2026',
+    authors: ['Pizarra, Bludylan Cyrus A.'],
+    adviser: 'Bajao, Clarice Portia',
+    abstract:
+      'Mixed-methods user design research plan, persona, empathy map, pegboard, and revised wireframe architecture for Shadecoded, a login-free cross-brand foundation shade finder inspired by Findation.com for college students shopping online in the Philippines. Combines a Slovin-calculated target survey sample (n = 353 from N = 2,999 Asia Pacific College undergraduates) with purposive semi-structured interviews and prototype usability testing (6 to 10 participants) across shopping behavior, shade matching experience, tools and content, product expectations, and emotional impact.',
+    findings: [
+      'Cited industry benchmarks showing 35% of makeup buyers identify shade matching as their single biggest challenge and 41% prioritize shade match above other purchasing factors (Cosmetic Business, 2024), within a $5.8 billion global shade finder market (Gutierrez, 2025).',
+      'Constructed the primary user persona (Ava Santiago, 21, college student and beauty content creator in Metro Manila) and empathy map alongside a 13-item Likert/ranking survey and qualitative interview guide.',
+      'Defined a login-free hierarchical information architecture across three core modules (2.0 Shade Match via Camera Scan or Manual Quiz into Cross-Brand Matrix Results, 3.0 Catalog with Undertone Filter, and 4.0 Community linking to the 4.1 Swatch Hub) backed by revised Canva pegboards and wireframes.',
+    ],
+    tags: ['User Research', 'Mixed Methods', 'Wireframing'],
+  },
+  {
     id: 'meta-trap-2026',
     pdfFile: 'research/the-meta-trap.pdf',
     title:

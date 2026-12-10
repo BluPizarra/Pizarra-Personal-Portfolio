@@ -21,7 +21,7 @@ export const PORTFOLIO_FAQS = [
     id: 'faq-research',
     question: 'Can I read your actual research papers here?',
     answer:
-      'Yes. Open the Research page to filter all six completed manuscripts and click View Paper (PDF) to read or download the full PDF directly inside the portfolio.',
+      'Yes. Open the Research page to filter all seven academic manuscripts and click View Paper (PDF) to read or download the full PDF directly inside the portfolio.',
   },
   {
     id: 'faq-certs',

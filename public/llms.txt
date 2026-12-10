@@ -17,7 +17,7 @@
 
 - [Overview](https://blupizarra.github.io/Pizarra-Personal-Portfolio/): Profile summary, services offered, academic standing, and live GitHub contribution graph.
 - [Projects](https://blupizarra.github.io/Pizarra-Personal-Portfolio/projects): Curated web, algorithm, and embedded hardware projects synced with the GitHub API.
-- [Research](https://blupizarra.github.io/Pizarra-Personal-Portfolio/research): Six completed academic research papers (PDF) covering quantitative regression, kinematics, hospital robotics, environmental STEM, and qualitative education studies.
+- [Research](https://blupizarra.github.io/Pizarra-Personal-Portfolio/research): Seven academic research papers (PDF) covering user design research, quantitative regression, kinematics, hospital robotics, environmental STEM, and qualitative education studies.
 - [Certifications](https://blupizarra.github.io/Pizarra-Personal-Portfolio/certifications): Eighteen verified credentials from Microsoft Learn, LinkedIn Learning, DataCamp, and The Linux Foundation.
 - [Experience & Skills](https://blupizarra.github.io/Pizarra-Personal-Portfolio/experience): Academic timeline and engineering competencies.
 - [Technical Stack](https://blupizarra.github.io/Pizarra-Personal-Portfolio/stack): React 19, Vite, Tailwind CSS, Sass, MySQL, Python, Java, Arduino Uno, and 74xx TTL logic.

@@ -7,6 +7,7 @@ import { Dialog } from './ui/Dialog';
 
 const RESEARCH_CATEGORIES = [
   'All',
+  'UI/UX & User Design',
   'Quantitative & Math',
   'STEM & Robotics',
   'Business & Robotics',
@@ -48,7 +49,7 @@ const ResearchSection = () => {
             Research Papers &amp; Academic Work
           </h1>
           <p className="mt-1 max-w-[65ch] text-sm text-[var(--text-muted)] sm:text-base">
-            View the full PDF manuscripts directly in-browser or inspect abstracts, proponents, and key findings across six completed studies.
+            View the full PDF manuscripts directly in-browser or inspect abstracts, proponents, and key findings across seven academic studies.
           </p>
         </div>
 
