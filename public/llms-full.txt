@@ -1,7 +1,7 @@
 # Bludylan Cyrus Pizarra — Complete Developer & Academic Profile
 
 Canonical URL: https://blupizarra.github.io/Pizarra-Personal-Portfolio/
-Last Updated: 2026-12-10
+Last Updated: 2026-12-14
 
 ## Biography
 
@@ -34,12 +34,17 @@ Bludylan Cyrus A. Pizarra (commonly searched as Bludylan Cyrus Pizarra, GitHub h
 6. Singkamas (Pachyrhizus erosus) Plant Extract as Coagulant in Carwash Wastewater Treatment (Taguig Science High School, December 2024) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/singkamas-wastewater.pdf
 7. Sipag at Tiyaga: Lived Experiences of Working Students in Balancing their Academic and Work Life at Polytechnic University of the Philippines (Taguig Science High School, May 2024) — https://blupizarra.github.io/Pizarra-Personal-Portfolio/research/sipag-at-tiyaga.pdf
 
-## Verified Certifications (18 Total)
+## Verified Certifications (34 Total: All 30 LinkedIn Certificates + 4 Microsoft Learn)
 
+- LinkedIn Learning (17): MongoDB Essential Training, Introduction to Neo4j, Excel: Managing and Analyzing Data, Redis Essential Training, Introduction to Cassandra, Learning Git and GitHub, Programming Foundations: Databases, React Essential Training, HTML/CSS/JS: Building the Web, Python Data Structures (Trees, Recursion, Stacks/Deques/Queues, Linked Lists), Learning Python, Python for Non-Programmers, Working Smarter with Microsoft 365, Excel Essential Training (Microsoft 365).
+- DataCamp (6): Intermediate Python for Developers, Intermediate Java, Introduction to Data, AI Fundamentals, Introduction to Java, Introduction to Python.
 - Microsoft Learn (4): SC-900T00 Security/Compliance/Identity Concepts, Microsoft Entra, Microsoft Security Solutions, Microsoft Purview.
-- LinkedIn Learning (10): Learning Git and GitHub, Programming Foundations: Databases, React, HTML/CSS/JS, Python Data Structures (Stacks, Linked Lists, Recursion, Trees), Learning Python, Python for Non-Programmers.
-- DataCamp (3): Introduction to Python, Intermediate Python, Introduction to Data Science.
+- Cisco (2): Exploring Networking with Cisco Packet Tracer, Getting Started with Cisco Packet Tracer.
 - The Linux Foundation (1): LFS101 Introduction to Linux.
+- Oracle (1): Java Foundations.
+- IBM (1): Project Management Fundamentals.
+- Notion (1): Notion Essentials Badge.
+- Salesforce (1): Agentblazer Workshop.
 
 ## Contact
 
