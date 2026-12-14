@@ -28,12 +28,12 @@ const ROUTE_SNAPSHOTS = [
   },
   {
     slug: 'certifications',
-    title: 'Certifications (18 Verified) | Bludylan Cyrus Pizarra',
+    title: 'Certifications (34 Verified) | Bludylan Cyrus Pizarra',
     description:
-      'Eighteen verified technical certifications earned by Bludylan Cyrus Pizarra from Microsoft Learn, LinkedIn Learning, DataCamp, and The Linux Foundation.',
+      'Thirty-four verified technical certifications (all 30 LinkedIn credentials plus Microsoft Learn modules) earned by Bludylan Cyrus Pizarra across LinkedIn Learning, DataCamp, Microsoft Learn, Cisco, Oracle, IBM, Notion, Salesforce, and The Linux Foundation.',
     heading: 'Certifications of Bludylan Cyrus Pizarra',
     summary:
-      'Verified credentials covering Microsoft SC-900T00 Security, Compliance, and Identity, React, Git & GitHub, Databases, Python Data Structures, Data Science, and Linux LFS101.',
+      'Verified credentials covering MongoDB, Neo4j, Redis, Cassandra, Microsoft SC-900T00, React, Git & GitHub, Java, Cisco Packet Tracer, Project Management, Python Data Structures, AI Fundamentals, Notion, Salesforce, and Linux LFS101.',
   },
   {
     slug: 'experience',
@@ -123,6 +123,14 @@ const prerenderRoutesPlugin = () => ({
         .replace(
           /<meta\s+property="og:url"\s+content="[^"]*"\s*\/>/,
           `<meta property="og:url" content="${canonical}" />`
+        )
+        .replace(
+          /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/>/,
+          `<meta name="twitter:title" content="${titleEscaped}" />`
+        )
+        .replace(
+          /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/>/,
+          `<meta name="twitter:description" content="${descEscaped}" />`
         )
         .replace(
           /<h1[^>]*>[\s\S]*?<\/h1>/,

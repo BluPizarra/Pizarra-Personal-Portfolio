@@ -27,7 +27,7 @@ export const PORTFOLIO_FAQS = [
     id: 'faq-certs',
     question: 'Where are your technical certifications listed?',
     answer:
-      'Open the Certifications page from the sidebar to browse all 18 certificates from Microsoft Learn, LinkedIn Learning, The Linux Foundation (LFS101), and DataCamp with full previews and LinkedIn Visit links.',
+      'Open the Certifications page from the sidebar to browse all 34 credentials (all 30 LinkedIn certifications plus 4 Microsoft Learn modules) across LinkedIn Learning, DataCamp, Microsoft Learn, Cisco, Oracle, IBM, Notion, Salesforce, and The Linux Foundation (LFS101).',
   },
   {
     id: 'faq-contact',

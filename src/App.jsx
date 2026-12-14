@@ -50,9 +50,9 @@ const ROUTE_META = {
       'Seven academic research manuscripts by Bludylan Cyrus Pizarra spanning user design research, quantitative regression, projectile kinematics, hospital robotics, and environmental STEM.',
   },
   '/certifications': {
-    title: 'Certifications (18 Verified) | Bludylan Cyrus Pizarra',
+    title: 'Certifications (34 Verified) | Bludylan Cyrus Pizarra',
     description:
-      'Eighteen verified technical certifications earned by Bludylan Cyrus Pizarra from Microsoft Learn, LinkedIn Learning, DataCamp, and The Linux Foundation.',
+      'Thirty-four verified technical certifications (all 30 LinkedIn credentials plus Microsoft Learn modules) earned by Bludylan Cyrus Pizarra across LinkedIn Learning, DataCamp, Microsoft Learn, Cisco, Oracle, IBM, Notion, Salesforce, and The Linux Foundation.',
   },
   '/experience': {
     title: 'Experience & Skills | Bludylan Cyrus Pizarra',
@@ -113,17 +113,25 @@ const ScrollAndMetaSync = ({ darkMode }) => {
     const meta = ROUTE_META[normalized] || ROUTE_META['/'];
     document.title = darkMode ? `${meta.title} (Dark)` : meta.title;
 
-    const descriptionTag = document.querySelector('meta[name="description"]');
-    if (descriptionTag) {
-      descriptionTag.setAttribute('content', meta.description);
-    }
+    const canonicalHref =
+      normalized === '/'
+        ? `${SITE_CANONICAL_ORIGIN}/`
+        : `${SITE_CANONICAL_ORIGIN}${normalized}`;
+
+    const setMetaContent = (selector, value) => {
+      const el = document.querySelector(selector);
+      if (el) el.setAttribute('content', value);
+    };
+
+    setMetaContent('meta[name="description"]', meta.description);
+    setMetaContent('meta[property="og:title"]', meta.title);
+    setMetaContent('meta[property="og:description"]', meta.description);
+    setMetaContent('meta[property="og:url"]', canonicalHref);
+    setMetaContent('meta[name="twitter:title"]', meta.title);
+    setMetaContent('meta[name="twitter:description"]', meta.description);
 
     const canonicalTag = document.querySelector('link[rel="canonical"]');
     if (canonicalTag) {
-      const canonicalHref =
-        normalized === '/'
-          ? `${SITE_CANONICAL_ORIGIN}/`
-          : `${SITE_CANONICAL_ORIGIN}${normalized}`;
       canonicalTag.setAttribute('href', canonicalHref);
     }
   }, [pathname, darkMode]);

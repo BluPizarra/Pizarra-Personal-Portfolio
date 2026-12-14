@@ -1,14 +1,49 @@
-# Allow all search engines, AI search discovery bots, and user-triggered fetchers
+# Allow all search engines, social link previews, and AI search discovery bots
 User-agent: *
 Allow: /
 
-# Search & AI discovery crawlers
+# Major Web Search Engines
 User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+# Social & Link Preview Crawlers
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# AI Search & Discovery Crawlers
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -27,13 +62,10 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
 User-agent: meta-webindexer
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: Applebot
 Allow: /
 
 Sitemap: https://blupizarra.github.io/Pizarra-Personal-Portfolio/sitemap.xml
